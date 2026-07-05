@@ -1,0 +1,236 @@
+
+{
+  "home": {
+    "seo": {
+      "title": "One Global Logistics | Global Freight & NVOCC Solutions",
+      "description": "One Global Logistics delivers reliable global freight forwarding, NVOCC, and supply chain solutions for businesses worldwide.",
+      "keywords": "One Global Logistics, global logistics, freight forwarding, NVOCC, supply chain, shipping services"
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "About Us | One Global Logistics",
+      "description": "Learn about One Global Logistics, our mission, values, and commitment to delivering efficient worldwide logistics services.",
+      "keywords": "about One Global Logistics, logistics company profile, global freight experts, logistics mission"
+    },
+    "hero": {
+      "title": "About Our Company",
+      "description": "We are redefining global logistics through our commitment to innovation, reliability, and seamless connectivity across the world."
+    },
+    "aboutSection": {
+      "title": "Your Trusted Partner in Global Logistics",
+      "subtitle": "Connecting Continents, Delivering Excellence",
+      "description": "With a legacy of excellence and a future-focused vision, One Global Logistics is your dedicated partner for navigating the complexities of international trade. We blend deep industry expertise with cutting-edge technology to deliver customized, efficient, and reliable logistics solutions that empower your business to thrive on a global scale."
+    },
+    "visionMission": {
+      "vision": {
+        "title": "Our Vision",
+        "description": "To be the world’s most trusted and innovative logistics partner, empowering global trade and connecting businesses to new opportunities with seamless, sustainable, and technology-driven solutions."
+      },
+      "mission": {
+        "title": "Our Mission",
+        "description": "To deliver exceptional logistics services by combining our global network with local expertise, fostering a culture of reliability, and investing in technology that provides transparency and efficiency for our clients."
+      }
+    }
+  },
+  "contact": {
+    "seo": {
+      "title": "Contact Us | One Global Logistics",
+      "description": "Get in touch with One Global Logistics for shipment inquiries, logistics support, and tailored freight solutions.",
+      "keywords": "contact One Global Logistics, logistics inquiry, freight support, shipping contact"
+    },
+    "hero": {
+      "title": "Get in Touch",
+      "description": "We're here to help and answer any questions you might have."
+    }
+  },
+  "customsClearance": {
+    "seo": {
+      "title": "Customs Clearance Services | One Global Logistics",
+      "description": "Expert solutions for seamless border crossings and efficient customs clearance for your shipments.",
+      "keywords": "customs clearance, import clearance, export clearance, regulatory compliance, logistics"
+    },
+    "hero": {
+      "title": "Customs Clearance Services",
+      "description": "Expert solutions for seamless border crossings"
+    },
+    "main": {
+      "title": "Seamless Customs Clearance Solutions",
+      "description1": "Navigating the complexities of global trade is simplified with our expert customs clearance services. We ensure your shipments move smoothly across borders, handling all aspects of the process from accurate documentation and tariff classification to regulatory compliance and specialized cargo handling.",
+      "description2": "Our experienced team stays abreast of evolving regulations, leverages advanced technology for expedited clearance, and maintains strong relationships with customs authorities worldwide. We prioritize transparency and open communication, providing real-time updates and peace of mind, allowing you to focus on your core business."
+    },
+    "features": [
+      {
+        "title": "Documentation Expertise",
+        "description": "Our team ensures all your customs documentation is accurate, complete, and submitted correctly, preventing delays and ensuring compliance with international regulations."
+      },
+      {
+        "title": "Regulatory Compliance",
+        "description": "Stay compliant with constantly evolving international trade regulations. We keep up-to-date with changes to ensure your shipments meet all legal requirements."
+      },
+      {
+        "title": "Expert Consultation",
+        "description": "Our customs experts provide guidance on duty and tax implications, helping you make informed decisions and optimize your international shipping strategy."
+      }
+    ],
+    "additionalServices": {
+      "import": {
+        "title": "Import Clearance",
+        "description": "Our import clearance services streamline the process of bringing goods into the country, ensuring compliance with local regulations and minimizing delays.",
+        "items": [
+          "Duty and tax calculation",
+          "Entry preparation and filing",
+          "Tariff classification",
+          "Customs examination support"
+        ]
+      },
+      "export": {
+        "title": "Export Clearance",
+        "description": "Our export clearance services ensure your goods leave the country efficiently, with all necessary documentation and compliance requirements met.",
+        "items": [
+          "Export documentation preparation",
+          "License and permit management",
+          "Security filing and compliance",
+          "Electronic export information filing"
+        ]
+      }
+    },
+    "cta": {
+      "title": "Need Customs Clearance Services?",
+      "description": "Contact our customs experts today for seamless border crossings."
+    }
+  },
+  "projectCargo": {
+    "seo": {
+      "title": "Project Cargo Services | One Global Logistics",
+      "description": "Specialized logistics for large, heavy, and complex project cargo. We manage oversized and heavy-lift shipments with precision.",
+      "keywords": "project cargo, heavy lift, oversized cargo, multimodal transport, logistics solutions"
+    },
+    "hero": {
+      "title": "Project Cargo Services",
+      "description": "At GGL, we specialize in managing project cargo—the transportation of large, heavy, high-value, or complex pieces of equipment and materials essential to major infrastructure, engineering, or industrial projects.Our expertise ensures that these shipments receive the customized handling, multimodal transport solutions, and precise coordination needed to meet strict timelines and safety standards."
+    },
+    "characteristics": {
+      "title": "Key Characteristics of Project Cargo",
+      "items": [
+        {
+          "title": "Oversized & Heavy Lift",
+          "description": "We handle cargo that exceeds standard shipping dimensions, such as turbines, generators, construction machinery, oil rigs, and windmill components."
+        },
+        {
+          "title": "Customized Handling",
+          "description": "Our services include specialized equipment like cranes, flat racks, heavy-duty trailers, and rigging systems to ensure safe and efficient transport."
+        },
+        {
+          "title": "Multimodal Transport",
+          "description": "We coordinate multiple modes of transport—sea, air, road, and rail—to move cargo from the origin to often remote or underdeveloped project sites."
+        },
+        {
+          "title": "Regulatory Complexity",
+          "description": "GGL manages permits, route surveys, customs clearance, and coordination with local authorities to navigate the complexities of international logistics."
+        }
+      ]
+    },
+    "whyChooseUs": {
+      "title": "Why Choose GGL for Your Project Cargo Needs?",
+      "description": "Managing project cargo requires experience, precision, and global coordination. As a seasoned freight forwarder and global logistics company, GGL provides:",
+      "items": [
+        {
+          "title": "Route Planning and Feasibility Studies",
+          "description": "We assess the most efficient and cost-effective routes for your cargo."
+        },
+        {
+          "title": "Secure Loading and Lashing",
+          "description": "Our team ensures that all cargo is securely loaded and lashed to prevent damage during transit."
+        },
+        {
+          "title": "Real-Time Shipment Tracking",
+          "description": "Stay informed with our tracking services, providing updates throughout the journey."
+        },
+        {
+          "title": "Coordination with Ports, Customs, and Local Transport Agencies",
+          "description": "We handle all logistics aspects, ensuring smooth operations from start to finish."
+        },
+        {
+          "title": "Cost-Effective Ocean Freight, Sea Freight, or Air Freight Solutions",
+          "description": "GGL offers tailored solutions to meet your specific needs and budget."
+        }
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of Professional Project Cargo Services",
+      "items": [
+        {
+          "title": "Minimized Risk of Damage or Delay",
+          "description": "Our experienced team ensures that your cargo is handled with the utmost care, reducing the risk of damage or delays."
+        },
+        {
+          "title": "Compliance with Safety and Legal Standards",
+          "description": "GGL adheres to all safety and legal regulations, ensuring that your shipments are compliant with international standards."
+        },
+        {
+          "title": "Cost Efficiency Through Optimized Planning",
+          "description": "We plan every aspect of the transport process to minimize costs and maximize efficiency."
+        },
+        {
+          "title": "Seamless International Logistics Support",
+          "description": "With our global network and expertise, we provide comprehensive support for your international shipments."
+        }
+      ]
+    },
+    "cta": {
+      "title": "LET GGL MOVE YOUR PROJECT FORWARD",
+      "description": "From the first mile to the final lift, GGL is your strategic partner in project cargo and international logistics. Our team of project specialists will work closely with you to plan every detail, ensure compliance, and execute a seamless delivery."
+    }
+  },
+  "terms": {
+    "seo": {
+      "title": "Terms of Use | One Global Logistics",
+      "description": "Read the Terms of Use for the One Global Logistics website.",
+      "keywords": "terms of use, legal, website terms"
+    }
+  },
+  "privacy": {
+    "seo": {
+      "title": "Privacy Policy | One Global Logistics",
+      "description": "Learn about how One Global Logistics handles and protects your data.",
+      "keywords": "privacy policy, data protection, user privacy"
+    }
+  },
+  "hero": {
+    "sliderImages": [
+      {
+        "src": "/h1.jpg",
+        "text": "Cost effective and top quality LCL & FCL services"
+      },
+      {
+        "src": "/h2.jpg",
+        "text": "Top-notch warehousing services for all your shipments"
+      },
+      {
+        "src": "/h3.jpg",
+        "text": "Get the best LCL & FCL services at unbeatable prices"
+      },
+      {
+        "src": "/h4.png",
+        "text": "Get the best logistics service at very competitive prices"
+      },
+      {
+        "src": "/15.png",
+        "text": "Cost effective and top quality LCL & FCL services"
+      },
+      {
+        "src": "/13.png",
+        "text": "Top-notch warehousing services for all your shipments"
+      },
+      {
+        "src": "/12.png",
+        "text": "Get the best LCL & FCL services at unbeatable prices"
+      },
+      {
+        "src": "/14.png",
+        "text": "Get the best logistics service at very competitive prices"
+      }
+    ]
+  }
+}
